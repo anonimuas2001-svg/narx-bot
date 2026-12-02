@@ -7,7 +7,7 @@ import time
 from flask import Flask
 
 # Hisobchi | @Narx_calc_bot
-TOKEN = os.getenv("BOT_TOKEN") or "BU YERGA YANGI TOKENNI QO'Y"
+TOKEN = os.getenv("9200511422:AAET38_3U7HCyOe8qIR13FCL6brFsMY4snY") or "BU YERGA YANGI TOKENNI QO'Y"
 bot = telebot.TeleBot(TOKEN)
 
 app = Flask(__name__)
