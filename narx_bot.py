@@ -6,10 +6,18 @@ import threading
 import time
 import ast
 import operator
+import os
+from flask import Flask
 
-# Hisobchi | @Narx_calc_bot
-TOKEN = "9200511422:AAHGotgOyn5-ljbRuuFs5uDGhPAp_tNhAL0"
+TOKEN = os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(TOKEN)
+
+app = Flask(__name__)
+@app.route('/')
+def home():
+    return "Hisobchi ishlayapti!"
+import threading
+threading.Thread(target=lambda: app.run(host='0.0.0.0', port=int(os.environ.get('PORT', 10000))), daemon=True).start()
 
 CACHE = {"rates": None, "rates_usd": None, "usd_uzs": 0, "last_update": "—"}
 
