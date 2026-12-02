@@ -9,7 +9,7 @@ import operator
 import os
 from flask import Flask
 
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("9200511422:AAHGotgOyn5-ljbRuuFs5uDGhPAp_tNhAL0")
 bot = telebot.TeleBot(TOKEN)
 
 app = Flask(__name__)
