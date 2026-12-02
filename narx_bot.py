@@ -7,7 +7,7 @@ import time
 from flask import Flask
 from telebot import types
 
-TOKEN = "BU YERGA YANGI TOKENNI QO'Y"
+TOKEN = "9200511422:AAET38_3U7HCyOe8qIR13FCL6brFsMY4snY"
 bot = telebot.TeleBot(TOKEN)
 
 # ===== Flask - Render va Web App uchun =====
